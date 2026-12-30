@@ -13,14 +13,12 @@ Developer and tech enthusiast based in **Casablanca, Morocco 🇲🇦**. Focused
 ---
 
 ### 🛠️ Tech Stack & Tools
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![Python](https://shields.io)
-![Linux](https://shields.io)
-![Bash](https://shields.io)
+- **Web:** HTML5 • CSS3 • JavaScript
+- **Systems & Security:** Linux • Bash Scripting
+- **Programming:** Python
 
 ---
 
 ### 📫 Connect With Me
-[![Instagram](https://shields.io)](https://instagram.com)
+- **Instagram:** [@zakaria_awissare_v1](https://instagram.com)
+
