@@ -20,5 +20,5 @@ Developer and tech enthusiast based in **Casablanca, Morocco 🇲🇦**. Focused
 ---
 
 ### 📫 Connect With Me
-- **Instagram:** [@zakaria_awissare_v1](https://instagram.com)
+- **Instagram:** https://www.instagram.com/zakaria_awissare_v1
 
