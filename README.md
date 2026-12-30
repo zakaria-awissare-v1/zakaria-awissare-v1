@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Zakaria (NEXUS) 👋
 
-<!--
-**zakaria-awissare-v1/zakaria-awissare-v1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Code. Build. Secure.
+Developer and tech enthusiast based in **Casablanca, Morocco 🇲🇦**. Focused on crafting sleek web interfaces, indie games, and exploring cybersecurity & Linux automation.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I'm Working On
+- 🎮 **NEXUS Store:** Building a modern dark-themed gaming storefront UI.
+- 🛡️ **Cybersecurity & Linux:** Exploring ethical hacking, network security, and Linux environments.
+- ⚙️ **Scripting & Automation:** Writing Python and Bash scripts to automate workflows.
+
+---
+
+### 🛠️ Tech Stack & Tools
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+![Python](https://shields.io)
+![Linux](https://shields.io)
+![Bash](https://shields.io)
+
+---
+
+### 📫 Connect With Me
+[![Instagram](https://shields.io)](https://instagram.com)
